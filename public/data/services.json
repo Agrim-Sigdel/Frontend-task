@@ -1,0 +1,161 @@
+{
+  "categories": [
+    "All Sewas",
+    "Facial Treatments",
+    "Threading & Waxing",
+    "Makeup & Beauty",
+    "Hair Services",
+    "Tech Support",
+    "Home Cleaning",
+    "Tutoring",
+    "Fitness & Yoga",
+    "Event Planning",
+    "Photography"
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "Deep Cleansing Facial",
+      "description": "Professional deep cleansing facial treatment for glowing skin. Includes exfoliation, extraction, and hydrating mask.",
+      "category": "Facial Treatments",
+      "originalPrice": 3000,
+      "discountedPrice": 1500,
+      "discountPercentage": 50,
+      "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80",
+      "provider": {
+        "name": "Priya Sharma",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+        "location": "Mumbai, Maharashtra",
+        "rating": 4.8,
+        "bio": "Certified beautician with 8 years of experience in skincare treatments.",
+        "experience": "8 years"
+      }
+    },
+    {
+      "id": "2",
+      "title": "Anti-Aging Facial",
+      "description": "Rejuvenating anti-aging treatment with collagen boost and vitamin C serum application.",
+      "category": "Facial Treatments",
+      "originalPrice": 4000,
+      "discountedPrice": 2400,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=800&q=80",
+      "provider": {
+        "name": "Anjali Verma",
+        "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80",
+        "location": "Delhi, NCR",
+        "rating": 4.9,
+        "bio": "Specialized in anti-aging treatments and organic skincare solutions.",
+        "experience": "10 years"
+      }
+    },
+    {
+      "id": "3",
+      "title": "Gold Facial Treatment",
+      "description": "Luxurious gold facial with 24k gold particles for radiant and youthful skin.",
+      "category": "Facial Treatments",
+      "originalPrice": 5000,
+      "discountedPrice": 3000,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=800&q=80",
+      "provider": {
+        "name": "Priya Sharma",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+        "location": "Mumbai, Maharashtra",
+        "rating": 4.8,
+        "bio": "Certified beautician with 8 years of experience in skincare treatments.",
+        "experience": "8 years"
+      }
+    },
+    {
+      "id": "4",
+      "title": "Threading & Waxing Package",
+      "description": "Complete threading for eyebrows and face, plus full arms waxing. Gentle and hygienic.",
+      "category": "Threading & Waxing",
+      "originalPrice": 800,
+      "discountedPrice": 480,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=800&q=80",
+      "provider": {
+        "name": "Meera Patel",
+        "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80",
+        "location": "Pune, Maharashtra",
+        "rating": 4.7,
+        "bio": "Expert in threading and waxing with gentle techniques for sensitive skin.",
+        "experience": "6 years"
+      }
+    },
+    {
+      "id": "5",
+      "title": "Bridal Makeup",
+      "description": "Complete bridal makeup package with HD finish, hairstyling, and draping. Trial included.",
+      "category": "Makeup & Beauty",
+      "originalPrice": 15000,
+      "discountedPrice": 10500,
+      "discountPercentage": 30,
+      "image": "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800&q=80",
+      "provider": {
+        "name": "Kavya Singh",
+        "avatar": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=200&q=80",
+        "location": "Bangalore, Karnataka",
+        "rating": 4.9,
+        "bio": "Professional makeup artist specializing in bridal looks and HD makeup.",
+        "experience": "12 years"
+      }
+    },
+    {
+      "id": "6",
+      "title": "Hair Spa & Treatment",
+      "description": "Deep conditioning hair spa with keratin treatment for smooth and shiny hair.",
+      "category": "Hair Services",
+      "originalPrice": 2500,
+      "discountedPrice": 1750,
+      "discountPercentage": 30,
+      "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80",
+      "provider": {
+        "name": "Ritu Kapoor",
+        "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80",
+        "location": "Delhi, NCR",
+        "rating": 4.6,
+        "bio": "Hair care specialist with expertise in various hair treatments and styling.",
+        "experience": "7 years"
+      }
+    },
+    {
+      "id": "7",
+      "title": "Computer & Laptop Repair",
+      "description": "Professional tech support for all computer issues. Hardware and software troubleshooting.",
+      "category": "Tech Support",
+      "originalPrice": 1500,
+      "discountedPrice": 900,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=800&q=80",
+      "provider": {
+        "name": "Rahul Kumar",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
+        "location": "Mumbai, Maharashtra",
+        "rating": 4.8,
+        "bio": "Certified computer technician with expertise in hardware and software repairs.",
+        "experience": "9 years"
+      }
+    },
+    {
+      "id": "8",
+      "title": "Deep Home Cleaning",
+      "description": "Complete deep cleaning service for 2BHK. Includes kitchen, bathrooms, and all rooms.",
+      "category": "Home Cleaning",
+      "originalPrice": 3500,
+      "discountedPrice": 2100,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80",
+      "provider": {
+        "name": "Sunita Devi",
+        "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&q=80",
+        "location": "Bangalore, Karnataka",
+        "rating": 4.7,
+        "bio": "Professional cleaning service provider with eco-friendly products.",
+        "experience": "5 years"
+      }
+    }
+  ]
+}
